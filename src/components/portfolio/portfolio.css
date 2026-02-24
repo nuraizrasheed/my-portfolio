@@ -1,0 +1,62 @@
+/* Container grid */
+.portfolio__container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+
+/* Card */
+.portfolio__item {
+  background: var(--color-bg-variant);
+  padding: 1.3rem;
+  border-radius: 2rem;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+/* Hover effect */
+.portfolio__item:hover {
+  background: transparent;
+  border-color: var(--color-primary-variant);
+}
+
+/* Image wrapper */
+.portfolio__item-image {
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
+/* Image */
+.portfolio__item-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Title */
+.portfolio__item h3 {
+  margin: 1.2rem 0 1.5rem;
+  font-size: 1.1rem;
+}
+
+/* Buttons alignment */
+.portfolio__item a {
+  margin: 0 0.5rem;
+}
+
+/* Tablet view */
+@media screen and (max-width: 1024px) {
+  .portfolio__container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+/* Mobile view */
+@media screen and (max-width: 600px) {
+  .portfolio__container {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

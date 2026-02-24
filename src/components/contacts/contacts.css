@@ -1,0 +1,109 @@
+/* ================= SECTION ================= */
+#contact {
+  margin-top: 6rem;
+  text-align: center;
+}
+
+/* Headings */
+#contact h5 {
+  color: var(--color-light);
+}
+
+#contact h2 {
+  color: var(--color-primary);
+  margin-bottom: 3rem;
+}
+
+/* ================= CONTAINER ================= */
+.container.contact__container {
+  width: 75%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 35% 60%;
+  gap: 5%;
+}
+
+/* ================= CONTACT OPTIONS ================= */
+.contact__options {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact__option {
+  background: var(--color-bg-variant);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover on card */
+.contact__option:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 22px rgba(0, 0, 0, 0.25);
+}
+
+/* Icons */
+.contact__option svg {
+  font-size: 1.8rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+/* Titles */
+.contact__option h4 {
+  margin-top: 0.5rem;
+}
+
+.contact__option h5 {
+  font-weight: 400;
+  color: var(--color-light);
+  margin-bottom: 0.7rem;
+}
+
+/* Links */
+.contact__option a {
+  font-size: 0.85rem;
+  color: var(--color-primary);
+}
+
+/* ================= FORM ================= */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 1.2rem;
+  border-radius: 0.5rem;
+  background: transparent;
+  border: 2px solid var(--color-bg-variant);
+  color: var(--color-white);
+  resize: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-light);
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+  .container.contact__container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+  .container.contact__container {
+    width: 90%;
+  }
+}
